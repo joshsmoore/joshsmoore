@@ -8,5 +8,4 @@ These days I'm focused on **AI-assisted development that holds up in production*
 - 📐 [uml-viewer](https://github.com/joshsmoore/uml-viewer): how I review PRs at the architecture level
 - 📸 [modifier-project](https://github.com/joshsmoore/modifier-project): a lighting experiment from my other hobby, photography
 
-Philadelphia, PA · [LinkedIn](https://www.linkedin.com/in/joshuasmoore)# joshsmoore
-# joshsmoore
+Philadelphia, PA · [LinkedIn](https://www.linkedin.com/in/joshuasmoore)
